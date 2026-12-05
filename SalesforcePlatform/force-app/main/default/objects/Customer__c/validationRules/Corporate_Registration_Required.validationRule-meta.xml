@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Corporate_Registration_Required</fullName>
+    <active>true</active>
+    <description>Requires registration number for Corporate customers</description>
+    <errorConditionFormula>AND(
+    RecordType.DeveloperName = &quot;Corporate&quot;,
+    ISBLANK(Company_Reg__c)
+)</errorConditionFormula>
+    <errorDisplayField>Company_Reg__c</errorDisplayField>
+    <errorMessage>Company Registration Number is required for Corporate customers.</errorMessage>
+</ValidationRule>
